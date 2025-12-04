@@ -1,3 +1,3 @@
-# Keep your package repository up to date:
+## Keep your package repository up to date:
 
 yum update -y
