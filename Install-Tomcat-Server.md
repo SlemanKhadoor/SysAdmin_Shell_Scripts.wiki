@@ -24,7 +24,7 @@ wget https:// link of the tar.gz core binary distribution from the official webs
 
 sudo mkdir /opt/tomcat
 sudo tar -xzf apache-tomcat-x.x.x.tar.gz -C /opt/tomcat --strip-components=1
-sudo chown -R tomcat:tomcat /opt/tomcat
-sudo sh -c 'chmod +x /opt/tomcat/bin/*.sh'
+<br>sudo chown -R tomcat:tomcat /opt/tomcat
+<br>sudo sh -c 'chmod +x /opt/tomcat/bin/*.sh'
 
 ## Configure Tomcat as a systemd Service
