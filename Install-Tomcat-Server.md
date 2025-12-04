@@ -28,4 +28,10 @@ sudo tar -xzf apache-tomcat-x.x.x.tar.gz -C /opt/tomcat --strip-components=1
 <br>sudo sh -c 'chmod +x /opt/tomcat/bin/*.sh'
 
 ### Configure Tomcat as a systemd Service
+### Reload the systemd manager, start, and enable Tomcat
+
+systemctl daemon-reload
+<br>systemctl start tomcat
+<br>systemctl enable tomcat
+<br>systemctl status tomcat
 
